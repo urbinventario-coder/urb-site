@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URB Construtora e Administração | Cuiabá – MT</title>
+<meta name="description" content="Desde 1987 construindo obras industriais, comerciais e residenciais em Mato Grosso. Obras, projetos, engenharia, topografia, gerenciamento e reformas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#121314;
+    --ink-2:#1d1f21;
+    --concrete:#e9e6e1;
+    --paper:#f6f4f0;
+    --line:#d6d1c9;
+    --muted:#6b6b6b;
+    --accent:#f26a1b;
+    --accent-dark:#c9540f;
+    --max:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.05;letter-spacing:-.02em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .eyebrow{font-family:Archivo,sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--accent)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-family:Archivo,sans-serif;font-weight:600;font-size:.95rem;border-radius:2px;transition:.2s}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:var(--accent-dark)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+  /* Header */
+  header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+  header.solid{background:rgba(18,19,20,.94);backdrop-filter:blur(8px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo img{height:38px}
+  .logo span{font-family:Archivo;font-weight:900;color:#fff;font-size:1.4rem}
+  nav ul{display:flex;gap:34px;list-style:none}
+  nav a{color:#fff;font-weight:500;font-size:.93rem;opacity:.85}
+  nav a:hover{opacity:1;color:var(--accent)}
+  .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+
+  /* Hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;background:var(--ink) url('https://urbmt.com/site/portfolio/emal/04.jpg') center/cover;overflow:hidden}
+  .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,20,.55) 0%,rgba(18,19,20,.35) 40%,rgba(18,19,20,.92) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding-bottom:70px;width:100%}
+  .hero h1{font-size:clamp(2.6rem,7vw,5.6rem);font-weight:900;max-width:14ch;margin:20px 0 22px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{font-size:1.15rem;max-width:52ch;opacity:.88;margin-bottom:34px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:70px;border-top:1px solid rgba(255,255,255,.2)}
+  .stat{padding:26px 24px 0 0}
+  .stat b{font-family:Archivo;font-weight:900;font-size:2.3rem;display:block;line-height:1}
+  .stat span{font-size:.88rem;opacity:.75}
+
+  /* Sections */
+  section{padding:110px 0}
+  .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
+  .sec-head h2{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:800;margin-top:16px}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
+
+  /* Empresa */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+  .about-img{position:relative;aspect-ratio:4/5;background:var(--concrete) url('https://urbmt.com/site/portfolio/torkoeste/01.jpg') center/cover}
+  .about-img .tag{position:absolute;left:-1px;bottom:-1px;background:var(--accent);color:#fff;padding:22px 26px;font-family:Archivo}
+  .about-img .tag b{font-size:2.6rem;font-weight:900;display:block;line-height:1}
+  .about-text h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:800;margin:16px 0 24px}
+  .about-text p{color:#3b3b3b;margin-bottom:18px;font-size:1.04rem}
+  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .areas span{border:1px solid var(--line);padding:8px 14px;font-size:.86rem;font-weight:500;background:#fff}
+
+  /* Serviços */
+  #servicos{background:var(--ink);color:#fff}
+  #servicos .sec-head p{color:#a9a9a9}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2e3032;border-left:1px solid #2e3032}
+  .service{padding:44px 36px;border-right:1px solid #2e3032;border-bottom:1px solid #2e3032;transition:.25s;position:relative}
+  .service:hover{background:var(--ink-2)}
+  .service .num{font-family:Archivo;font-weight:600;color:var(--accent);font-size:.85rem}
+  .service h3{font-size:1.55rem;font-weight:800;margin:44px 0 10px}
+  .service p{color:#a9a9a9;font-size:.95rem}
+
+  /* Portfólio */
+  .portfolio{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .project{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--ink-2);color:#fff}
+  .project img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .project:hover img{transform:scale(1.06)}
+  .project::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.85))}
+  .project .info{position:absolute;left:22px;right:22px;bottom:20px;z-index:2}
+  .project small{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .project h3{font-size:1.3rem;font-weight:800;margin-top:4px}
+
+  /* Diferenciais */
+  #diferenciais{background:var(--concrete)}
+  .diffs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .diff{background:#fff;padding:40px 34px;border-top:3px solid var(--accent)}
+  .diff .icon{width:46px;height:46px;color:var(--accent);margin-bottom:26px}
+  .diff h3{font-size:1.4rem;font-weight:800;margin-bottom:12px}
+  .diff p{color:var(--muted);font-size:.96rem}
+
+  /* Clientes */
+  .clients{display:grid;grid-template-columns:repeat(9,1fr);gap:14px;align-items:center}
+  .clients img{width:100%;aspect-ratio:3/2;object-fit:contain;filter:grayscale(1);opacity:.7;transition:.25s;background:#fff;padding:10px;border:1px solid var(--line)}
+  .clients img:hover{filter:none;opacity:1}
+
+  /* Contato */
+  #contato{background:var(--ink);color:#fff;padding-bottom:0}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+  .contact-grid h2{font-size:clamp(2.2rem,5vw,4rem);font-weight:900;margin:16px 0 26px}
+  .contact-list{list-style:none;margin:34px 0 36px}
+  .contact-list li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid #2e3032}
+  .contact-list small{display:block;color:#8d8d8d;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em}
+  .contact-list a:hover{color:var(--accent)}
+  .map{min-height:420px;filter:grayscale(.85) contrast(1.05)}
+  .map iframe{width:100%;height:100%;min-height:420px;border:0}
+  footer{background:var(--ink);color:#7d7d7d;font-size:.85rem;border-top:1px solid #2e3032;margin-top:90px}
+  footer .wrap{display:flex;justify-content:space-between;padding-top:26px;padding-bottom:26px;flex-wrap:wrap;gap:10px}
+
+  .wa-float{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:.2s}
+  .wa-float:hover{transform:scale(1.07)}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:960px){
+    nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:10px 24px 24px}
+    nav ul.open{display:flex}
+    nav li a{display:block;padding:14px 0;border-bottom:1px solid #2e3032}
+    .menu-btn{display:block}
+    header:has(ul.open){background:var(--ink)}
+    .sec-head,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+    .services,.diffs{grid-template-columns:1fr}
+    .portfolio{grid-template-columns:1fr 1fr}
+    .clients{grid-template-columns:repeat(3,1fr)}
+    .stats{grid-template-columns:1fr;}
+    .stat{padding:18px 0 0}
+    section{padding:80px 0}
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="logo"><img src="https://urbmt.com/site/logo_white.png" alt="URB Construtora" onerror="this.outerHTML='<span>URB</span>'"></a>
+    <nav>
+      <ul id="menu">
+        <li><a href="#empresa">Empresa</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <video autoplay muted loop playsinline poster="https://urbmt.com/site/portfolio/emal/04.jpg">
+    <source src="https://urbmt.com/site/portfolio.mp4" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <div class="eyebrow">Construtora · Cuiabá – MT · Desde 1987</div>
+    <h1>Construímos o que <em>move</em> Mato Grosso.</h1>
+    <p>Obras industriais, comerciais e residenciais com excelência, qualidade e segurança em cada projeto.</p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/556599813519" target="_blank" class="btn btn-accent">Solicitar orçamento →</a>
+      <a href="#portfolio" class="btn btn-ghost">Ver obras</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1987</b><span>Ano de fundação</span></div>
+      <div class="stat"><b>30+ anos</b><span>De atuação em obras de grande porte</span></div>
+      <div class="stat"><b>Nº 1</b><span>Em volume de concreto lançado entre as construtoras de MT</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="empresa">
+  <div class="wrap about-grid">
+    <div class="about-img reveal">
+      <div class="tag"><b>30+</b>anos de obras</div>
+    </div>
+    <div class="about-text reveal">
+      <div class="eyebrow">A empresa</div>
+      <h2>Experiência de quem constrói em grande escala.</h2>
+      <p>Fundada em 1987, a URB Construtora e Administração tem o maior volume de concreto lançado entre as construtoras de Mato Grosso.</p>
+      <p>Atuamos na construção industrial, comercial e residencial, com departamento próprio para obras comerciais e residenciais. Geramos empregos diretos e indiretos, apoiamos práticas ambientais e financiamos projetos sociais.</p>
+      <div class="areas">
+        <span>Mineração</span><span>Usinas de energia</span><span>Redes de transmissão</span><span>Gasodutos</span><span>Armazenamento de grãos</span><span>Contenção de encostas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="eyebrow">Serviços</div><h2>Da topografia à entrega da obra.</h2></div>
+      <p>Uma equipe completa para tirar o seu projeto do papel, com controle de prazo, custo e qualidade em todas as etapas.</p>
+    </div>
+    <div class="services reveal">
+      <div class="service"><span class="num">01</span><h3>Obras</h3><p>Execução de obras industriais, comerciais e residenciais de pequeno a grande porte.</p></div>
+      <div class="service"><span class="num">02</span><h3>Projetos</h3><p>Desenvolvimento e compatibilização de projetos alinhados à execução.</p></div>
+      <div class="service"><span class="num">03</span><h3>Engenharia</h3><p>Soluções técnicas para estruturas, fundações e infraestrutura.</p></div>
+      <div class="service"><span class="num">04</span><h3>Topografia</h3><p>Levantamentos e locação de obra com precisão desde o primeiro dia.</p></div>
+      <div class="service"><span class="num">05</span><h3>Gerenciamento</h3><p>Planejamento, controle de custos e acompanhamento de cronograma.</p></div>
+      <div class="service"><span class="num">06</span><h3>Reformas</h3><p>Ampliações e modernizações com mínima interferência na operação.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="eyebrow">Portfólio</div><h2>Obras que falam por nós.</h2></div>
+      <p>Indústria, energia, gás e habitação: projetos entregues em diferentes setores da economia de Mato Grosso.</p>
+    </div>
+    <div class="portfolio reveal">
+      <a class="project" href="https://urbmt.com/site/portfolio-emal.php" target="_blank"><img src="https://urbmt.com/site/portfolio/emal/04.jpg" alt="Obra industrial EMAL" loading="lazy"><div class="info"><small>Industrial</small><h3>EMAL</h3></div></a>
+      <a class="project" href="https://urbmt.com/site/portfolio-residencial.php" target="_blank"><img src="https://urbmt.com/site/portfolio/residencial/01.jpeg" alt="Obra residencial" loading="lazy"><div class="info"><small>Residencial</small><h3>Residencial</h3></div></a>
+      <a class="project" href="https://urbmt.com/site/portfolio-gasocidente.php" target="_blank"><img src="https://urbmt.com/site/portfolio/gasocidente/09.jpeg" alt="Gasoduto Gasocidente" loading="lazy"><div class="info"><small>Gasodutos</small><h3>Gasocidente</h3></div></a>
+      <a class="project" href="https://urbmt.com/site/portfolio-torkoeste.php" target="_blank"><img src="https://urbmt.com/site/portfolio/torkoeste/01.jpg" alt="Obra comercial Torkoeste" loading="lazy"><div class="info"><small>Comercial</small><h3>Torkoeste</h3></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="eyebrow">Diferenciais</div><h2>Como trabalhamos.</h2></div>
+      <p>Compromissos que seguimos em todas as obras, da mobilização à entrega.</p>
+    </div>
+    <div class="diffs reveal">
+      <div class="diff">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+        <h3>Segurança do trabalho</h3><p>Treinamentos, inspeções, equipamentos de proteção e procedimentos de emergência em todas as frentes de obra.</p>
+      </div>
+      <div class="diff">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></svg>
+        <h3>Sustentabilidade</h3><p>Práticas ambientais responsáveis em todas as fases do projeto, do planejamento à entrega.</p>
+      </div>
+      <div class="diff">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
+        <h3>Otimização de recursos</h3><p>Planejamento focado em economia de tempo e custos, sem abrir mão da qualidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="clientes">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:40px">
+      <div><div class="eyebrow">Clientes e parceiros</div><h2>Quem confia na URB.</h2></div>
+    </div>
+    <div class="clients reveal">
+      <img src="https://urbmt.com/site/images/image1.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image2.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image3.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image4.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image5.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image6.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image7.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image8.jpg" alt="Cliente" loading="lazy">
+      <img src="https://urbmt.com/site/images/image9.jpg" alt="Cliente" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <div class="eyebrow">Contato</div>
+      <h2>Vamos tirar sua obra do papel?</h2>
+      <ul class="contact-list">
+        <li><div><small>Endereço</small>Av. Isaac Póvoas, 1331, Sala 51<br>Centro Norte, Cuiabá – MT, 78045-900</div></li>
+        <li><div><small>Telefone</small><a href="tel:+556533652954">(65) 3365-2954</a></div></li>
+        <li><div><small>WhatsApp</small><a href="https://wa.me/556599813519" target="_blank">(65) 9981-3519</a></div></li>
+        <li><div><small>Instagram</small><a href="https://www.instagram.com/urbmtconstrutora/" target="_blank">@urbmtconstrutora</a></div></li>
+      </ul>
+      <a href="https://wa.me/556599813519" target="_blank" class="btn btn-accent">Falar no WhatsApp →</a>
+    </div>
+    <div class="map reveal">
+      <iframe src="https://www.google.com/maps?q=Av.+Isaac+P%C3%B3voas,+1331,+Cuiab%C3%A1+-+MT&output=embed" loading="lazy" title="Mapa URB Construtora"></iframe>
+    </div>
+  </div>
+  <footer>
+    <div class="wrap">
+      <span>© <span id="ano"></span> URB Construtora e Administração. Todos os direitos reservados.</span>
+      <a href="#top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+</section>
+
+<a class="wa-float" href="https://wa.me/556599813519" target="_blank" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const header = document.querySelector('header');
+  const onScroll = () => header.classList.toggle('solid', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll); onScroll();
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
