@@ -3,492 +3,400 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>URB Construtora e Administração | Cuiabá – MT</title>
-<meta name="description" content="Desde 1987 construindo obras industriais, comerciais e residenciais em Mato Grosso. Obras, projetos, engenharia, topografia, gerenciamento e reformas.">
+<title>URB Construtora e Administração | Obras de grande porte em Mato Grosso</title>
+<meta name="description" content="Desde 1987, a URB executa obras industriais, comerciais e residenciais em Mato Grosso: mineração, energia, transmissão, gasodutos e armazenamento de grãos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#121314;
-    --ink-2:#1d1f21;
-    --concrete:#e9e6e1;
-    --paper:#f6f4f0;
-    --line:#d6d1c9;
-    --muted:#6b6b6b;
-    --accent:#f26a1b;
-    --accent-dark:#c9540f;
-    --max:1200px;
+    --black:#000;
+    --white:#ededea;
+    --gray:#8c8c88;
+    --dim:#3b3b39;
+    --line:#262625;
+    --earth:#b23a1e;
+    --pad:clamp(20px,4vw,64px);
+    --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+    --text:"Instrument Sans",system-ui,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
-  img{max-width:100%;display:block}
-  a{color:inherit;text-decoration:none}
-  h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.05;letter-spacing:-.02em}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-  .eyebrow{font-family:Archivo,sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px}
-  .eyebrow::before{content:"";width:28px;height:2px;background:var(--accent)}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-family:Archivo,sans-serif;font-weight:600;font-size:.95rem;border-radius:2px;transition:.2s}
-  .btn-accent{background:var(--accent);color:#fff}
-  .btn-accent:hover{background:var(--accent-dark)}
-  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
-  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+  body{background:var(--black);color:var(--white);font-family:var(--text);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  img,video{display:block;max-width:100%}
+  a{color:inherit}
+  ::selection{background:var(--earth);color:#fff}
+  :focus-visible{outline:2px solid var(--earth);outline-offset:4px}
+  h1,h2,h3{font-family:var(--display);font-weight:900;line-height:.86;letter-spacing:-.005em;text-transform:uppercase}
 
-  /* Header */
-  header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
-  header.solid{background:rgba(18,19,20,.94);backdrop-filter:blur(8px)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .logo img{height:38px}
-  .logo span{font-family:Archivo;font-weight:900;color:#fff;font-size:1.4rem}
-  nav ul{display:flex;gap:34px;list-style:none}
-  nav a{color:#fff;font-weight:500;font-size:.93rem;opacity:.85}
-  nav a:hover{opacity:1;color:var(--accent)}
-  .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+  /* granulado de filme sobre tudo */
+  body::after{content:"";position:fixed;inset:-50%;z-index:100;pointer-events:none;opacity:.08;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    animation:grain 1s steps(4) infinite}
+  @keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
 
-  /* Hero */
-  .hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;background:var(--ink) url('https://urbmt.com/site/portfolio/emal/04.jpg') center/cover;overflow:hidden}
-  .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,20,.55) 0%,rgba(18,19,20,.35) 40%,rgba(18,19,20,.92) 100%)}
-  .hero .wrap{position:relative;z-index:2;padding-bottom:70px;width:100%}
-  .hero h1{font-size:clamp(2.6rem,7vw,5.6rem);font-weight:900;max-width:14ch;margin:20px 0 22px}
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero p{font-size:1.15rem;max-width:52ch;opacity:.88;margin-bottom:34px}
-  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:70px;border-top:1px solid rgba(255,255,255,.2)}
-  .stat{padding:26px 24px 0 0}
-  .stat b{font-family:Archivo;font-weight:900;font-size:2.3rem;display:block;line-height:1}
-  .stat span{font-size:.88rem;opacity:.75}
+  .bw{filter:grayscale(1) contrast(1.18) brightness(.82)}
 
-  /* Sections */
-  section{padding:110px 0}
-  .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
-  .sec-head h2{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:800;margin-top:16px}
-  .sec-head p{color:var(--muted);font-size:1.05rem}
+  /* Navegação */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px var(--pad);mix-blend-mode:difference;color:#fff}
+  .nav img{height:34px}
+  .nav ul{display:flex;gap:clamp(18px,3vw,40px);list-style:none;font-size:.95rem}
+  .nav a{text-decoration:none}
+  .nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+  /* HERO: o quadro de cinema que abre */
+  .hero{height:260vh;position:relative}
+  .hero-sticky{position:sticky;top:0;height:100vh;overflow:hidden}
+  .hero-media{position:absolute;inset:0;clip-path:inset(52% 4% 9% 46%);will-change:clip-path;background:#151515}
+  .hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.75))}
+  .hero-title{position:absolute;left:var(--pad);top:15vh;z-index:2;font-size:clamp(4.2rem,14vw,16rem);mix-blend-mode:difference;color:#fff;will-change:transform}
+  .hero-title span{display:block}
+  .hero-caption{position:absolute;left:var(--pad);bottom:9vh;z-index:3;max-width:34ch;font-size:clamp(1.05rem,1.6vw,1.35rem);opacity:0}
+  .hero-cue{position:absolute;left:var(--pad);bottom:9vh;z-index:3;font-size:.9rem;color:var(--gray);display:flex;align-items:center;gap:12px}
+  .hero-cue::before{content:"";width:1px;height:38px;background:var(--gray);animation:cue 2s ease-in-out infinite;transform-origin:top}
+  @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+
+
+  /* Antes e depois: a única seção em cores */
+  .ba{height:520vh;position:relative}
+  .ba-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background:#000}
+  .ba-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba-after{position:absolute;inset:0;clip-path:inset(0 100% 0 0);will-change:clip-path}
+  #baSeq{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+  .ba-sticky::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 32%,rgba(0,0,0,0) 72%,rgba(0,0,0,.55) 100%)}
+  .ba-line{position:absolute;top:0;bottom:0;left:0;width:2px;margin-left:-1px;background:#fff;z-index:2;opacity:0}
+  .ba-line::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.35);backdrop-filter:blur(4px)}
+  .ba-head{position:absolute;left:var(--pad);top:clamp(90px,14vh,130px);z-index:3;max-width:min(640px,86vw)}
+  .ba-head h2{font-size:clamp(3rem,7.4vw,7.4rem)}
+  .ba-head p{margin-top:16px;font-size:clamp(1rem,1.4vw,1.2rem);max-width:40ch;color:#e6e6e2}
+  .ba-tag{position:absolute;bottom:clamp(24px,6vh,56px);z-index:3;font-weight:600;font-size:.95rem;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);padding:9px 14px}
+  .ba-tag-l{left:var(--pad)}
+  .ba-tag-r{right:var(--pad);opacity:0}
+  .ba-end{position:absolute;left:var(--pad);bottom:clamp(24px,6vh,56px);z-index:3;max-width:36ch;font-size:clamp(1.05rem,1.6vw,1.35rem);opacity:0}
+
+  /* Seções comuns */
+  .block{padding:clamp(90px,14vw,190px) var(--pad)}
+  .split{display:grid;grid-template-columns:1fr 2.2fr;gap:clamp(30px,5vw,80px)}
+  .label{font-family:var(--text);font-size:1rem;font-weight:500;color:var(--gray);text-transform:none;letter-spacing:0;line-height:1.4}
 
   /* Empresa */
-  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
-  .about-img{position:relative;aspect-ratio:4/5;background:var(--concrete) url('https://urbmt.com/site/portfolio/torkoeste/01.jpg') center/cover}
-  .about-img .tag{position:absolute;left:-1px;bottom:-1px;background:var(--accent);color:#fff;padding:22px 26px;font-family:Archivo}
-  .about-img .tag b{font-size:2.6rem;font-weight:900;display:block;line-height:1}
-  .about-text h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:800;margin:16px 0 24px}
-  .about-text p{color:#3b3b3b;margin-bottom:18px;font-size:1.04rem}
-  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-  .areas span{border:1px solid var(--line);padding:8px 14px;font-size:.86rem;font-weight:500;background:#fff}
+  .statement{font-size:clamp(1.7rem,3.3vw,3.1rem);line-height:1.18;font-weight:500;letter-spacing:-.015em;max-width:26ch}
+  .statement-sub{margin-top:clamp(28px,4vw,48px);color:var(--gray);max-width:58ch;font-size:1.08rem}
+
+  /* Onde atuamos */
+  .areas-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(30px,4vw,56px)}
+  .areas-head p{color:var(--gray);max-width:36ch}
+  .areas{list-style:none;border-top:1px solid var(--line)}
+  .areas li{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.6rem,8.2vw,8.6rem);line-height:.95;padding:.08em 0 .02em;border-bottom:1px solid var(--line);color:var(--dim);transition:color .35s}
+  .areas li:hover{color:var(--white)}
+
+  /* Obras: cenas que se empilham */
+  .obras-intro{padding:clamp(90px,12vw,160px) var(--pad) clamp(40px,6vw,80px)}
+  .obras-intro h2{font-size:clamp(4rem,16vw,17rem)}
+  .scene{position:sticky;top:0;height:100vh;overflow:hidden;background:#111}
+  .scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.8) 100%)}
+  .scene-info{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(30px,6vh,70px);z-index:2;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .scene-info small{display:block;font-size:1rem;color:#cfcfcb;margin-bottom:10px}
+  .scene-info h3{font-size:clamp(3.6rem,13vw,13rem)}
+  .scene-info a{font-weight:500;text-underline-offset:6px;white-space:nowrap}
+  .scene-info a:hover{color:#fff;text-decoration-color:var(--earth)}
 
   /* Serviços */
-  #servicos{background:var(--ink);color:#fff}
-  #servicos .sec-head p{color:#a9a9a9}
-  .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2e3032;border-left:1px solid #2e3032}
-  .service{padding:44px 36px;border-right:1px solid #2e3032;border-bottom:1px solid #2e3032;transition:.25s;position:relative}
-  .service:hover{background:var(--ink-2)}
-  .service .num{font-family:Archivo;font-weight:600;color:var(--accent);font-size:.85rem}
-  .service h3{font-size:1.55rem;font-weight:800;margin:44px 0 10px}
-  .service p{color:#a9a9a9;font-size:.95rem}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .service{padding:34px 28px 44px 0;border-bottom:1px solid var(--line)}
+  .service h3{font-size:clamp(2rem,3vw,2.8rem);margin-bottom:12px}
+  .service p{color:var(--gray);max-width:32ch}
 
-  /* Processo (animação no scroll) */
-  #processo{padding:0;height:420vh;position:relative;background:#0e0f10;color:#fff}
-  .proc-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px}
-  .proc-inner{max-width:var(--max);margin:0 auto;height:100%;padding:96px 24px 56px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
-  .proc-text h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:900;margin:16px 0 34px}
-  .proc-steps{list-style:none;border-left:1px solid #2e3032}
-  .proc-steps li{padding:14px 0 14px 24px;position:relative;opacity:.35;transition:opacity .4s}
-  .proc-steps li::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .4s}
-  .proc-steps li.active{opacity:1}
-  .proc-steps li.active::before{transform:scaleY(1)}
-  .proc-steps b{font-family:Archivo;font-size:1.25rem;font-weight:800;display:block}
-  .proc-steps b span{color:var(--accent);font-size:.85rem;margin-right:10px}
-  .proc-steps p{color:#a9a9a9;font-size:.92rem;max-height:0;overflow:hidden;transition:max-height .5s,margin .5s}
-  .proc-steps li.active p{max-height:90px;margin-top:6px}
-  .proc-scene svg{width:100%;height:auto;max-height:72vh;display:block}
-  .proc-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:#1f2123}
-  .proc-bar span{display:block;height:100%;width:0;background:var(--accent)}
-  .proc-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#777;transition:opacity .4s}
-  #ex-building .win{fill:#2a2d30;transition:fill .6s}
-  #ex-building.lit .win{fill:#ffd27a}
+  /* Como trabalhamos */
+  .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,60px)}
+  .principles h3{font-size:clamp(1.9rem,2.6vw,2.5rem);margin-bottom:14px}
+  .principles p{color:var(--gray);max-width:36ch}
 
-  /* Portfólio */
-  .portfolio{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .project{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--ink-2);color:#fff}
-  .project img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-  .project:hover img{transform:scale(1.06)}
-  .project::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.85))}
-  .project .info{position:absolute;left:22px;right:22px;bottom:20px;z-index:2}
-  .project small{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
-  .project h3{font-size:1.3rem;font-weight:800;margin-top:4px}
-
-  /* Diferenciais */
-  #diferenciais{background:var(--concrete)}
-  .diffs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  .diff{background:#fff;padding:40px 34px;border-top:3px solid var(--accent)}
-  .diff .icon{width:46px;height:46px;color:var(--accent);margin-bottom:26px}
-  .diff h3{font-size:1.4rem;font-weight:800;margin-bottom:12px}
-  .diff p{color:var(--muted);font-size:.96rem}
-
-  /* Clientes */
-  .clients{display:grid;grid-template-columns:repeat(9,1fr);gap:14px;align-items:center}
-  .clients img{width:100%;aspect-ratio:3/2;object-fit:contain;filter:grayscale(1);opacity:.7;transition:.25s;background:#fff;padding:10px;border:1px solid var(--line)}
-  .clients img:hover{filter:none;opacity:1}
+  /* Clientes: a única seção clara, uma pausa no filme */
+  .clients-sec{background:var(--white);color:var(--black)}
+  .clients-sec .label{color:#55554f}
+  .clients{display:grid;grid-template-columns:repeat(9,1fr);gap:clamp(12px,2vw,28px);align-items:center;margin-top:40px}
+  .clients img{width:100%;aspect-ratio:3/2;object-fit:contain;filter:grayscale(1) contrast(1.1);mix-blend-mode:multiply}
 
   /* Contato */
-  #contato{background:var(--ink);color:#fff;padding-bottom:0}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
-  .contact-grid h2{font-size:clamp(2.2rem,5vw,4rem);font-weight:900;margin:16px 0 26px}
-  .contact-list{list-style:none;margin:34px 0 36px}
-  .contact-list li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid #2e3032}
-  .contact-list small{display:block;color:#8d8d8d;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em}
-  .contact-list a:hover{color:var(--accent)}
-  .map{min-height:420px;filter:grayscale(.85) contrast(1.05)}
-  .map iframe{width:100%;height:100%;min-height:420px;border:0}
-  footer{background:var(--ink);color:#7d7d7d;font-size:.85rem;border-top:1px solid #2e3032;margin-top:90px}
-  footer .wrap{display:flex;justify-content:space-between;padding-top:26px;padding-bottom:26px;flex-wrap:wrap;gap:10px}
+  .contact h2{font-size:clamp(3.4rem,11vw,12rem);max-width:12ch}
+  .contact-row{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:clamp(24px,4vw,60px);align-items:start;margin-top:clamp(50px,7vw,90px);padding-top:34px;border-top:1px solid var(--line)}
+  .btn{display:inline-block;background:var(--earth);color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;padding:18px 30px;transition:background .2s}
+  .btn:hover{background:#8f2d16}
+  .contact-row small{display:block;color:var(--gray);font-size:.9rem;margin-bottom:6px}
+  .contact-row a{text-decoration:none}
+  .contact-row a:hover{text-decoration:underline;text-underline-offset:5px}
+  footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:28px var(--pad) 36px;color:var(--gray);font-size:.88rem}
 
-  .wa-float{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:.2s}
-  .wa-float:hover{transform:scale(1.07)}
+  .wa{position:fixed;right:22px;bottom:22px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--white);display:grid;place-items:center;transition:transform .2s}
+  .wa:hover{transform:scale(1.07)}
 
-  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  @media (max-width:960px){
-    nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:10px 24px 24px}
-    nav ul.open{display:flex}
-    nav li a{display:block;padding:14px 0;border-bottom:1px solid #2e3032}
-    .menu-btn{display:block}
-    header:has(ul.open){background:var(--ink)}
-    .sec-head,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
-    .services,.diffs{grid-template-columns:1fr}
-    .proc-inner{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:90px 20px 40px;gap:10px;align-content:start}
-    .proc-text h2{margin:10px 0 14px}
-    .proc-steps li{padding:8px 0 8px 18px}
-    .proc-steps li:not(.active){display:none}
-    .proc-scene{align-self:center}
-    .portfolio{grid-template-columns:1fr 1fr}
+  @media (max-width:900px){
+    .nav ul li:not(:last-child){display:none}
+    .split,.services,.principles,.contact-row{grid-template-columns:1fr}
+    .areas-head{display:block}
+    .areas-head p{margin-top:16px}
     .clients{grid-template-columns:repeat(3,1fr)}
-    .stats{grid-template-columns:1fr;}
-    .stat{padding:18px 0 0}
-    section{padding:80px 0}
+    .hero-title{top:14vh;font-size:16.5vw}
+    .hero-media{clip-path:inset(56% 5% 12% 22%)}
+    .ba-img{object-position:30% 50%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    body::after{animation:none}
+    .hero{height:100vh}
+    .hero-media{clip-path:inset(0)!important}
+    .hero-caption{opacity:1!important}
+    .hero-cue{display:none}
+    .ba{height:100vh}
   }
 </style>
 </head>
 <body>
 
-<header id="top">
-  <div class="wrap nav">
-    <a href="#" class="logo"><img src="https://urbmt.com/site/logo_white.png" alt="URB Construtora" onerror="this.outerHTML='<span>URB</span>'"></a>
-    <nav>
-      <ul id="menu">
-        <li><a href="#empresa">Empresa</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#portfolio">Portfólio</a></li>
-        <li><a href="#diferenciais">Diferenciais</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-    <button class="menu-btn" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
-  </div>
+<header class="nav">
+  <a href="#topo" aria-label="URB Construtora, início"><img src="https://urbmt.com/site/logo_white.png" alt="URB Construtora"></a>
+  <ul>
+    <li><a href="#empresa">Empresa</a></li>
+    <li><a href="#obras">Obras</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
 </header>
 
-<section class="hero">
-  <video autoplay muted loop playsinline poster="https://urbmt.com/site/portfolio/emal/04.jpg">
-    <source src="https://urbmt.com/site/portfolio.mp4" type="video/mp4">
-  </video>
-  <div class="wrap">
-    <div class="eyebrow">Construtora · Cuiabá – MT · Desde 1987</div>
-    <h1>Construímos o que <em>move</em> Mato Grosso.</h1>
-    <p>Obras industriais, comerciais e residenciais com excelência, qualidade e segurança em cada projeto.</p>
-    <div class="hero-ctas">
-      <a href="https://wa.me/556599813519" target="_blank" class="btn btn-accent">Solicitar orçamento →</a>
-      <a href="#portfolio" class="btn btn-ghost">Ver obras</a>
+<main id="topo">
+
+<section class="hero" id="hero">
+  <div class="hero-sticky">
+    <div class="hero-media bw" id="heroMedia">
+      <video autoplay muted loop playsinline poster="assets/hero.jpg">
+        <source src="assets/hero.mp4" type="video/mp4">
+      </video>
     </div>
-    <div class="stats">
-      <div class="stat"><b>1987</b><span>Ano de fundação</span></div>
-      <div class="stat"><b>30+ anos</b><span>De atuação em obras de grande porte</span></div>
-      <div class="stat"><b>Nº 1</b><span>Em volume de concreto lançado entre as construtoras de MT</span></div>
-    </div>
+    <h1 class="hero-title" id="heroTitle"><span>Construindo</span><span>Mato Grosso</span><span>desde 1987</span></h1>
+    <p class="hero-caption" id="heroCaption">Obras industriais, comerciais e residenciais para mineração, energia, gás e armazenamento de grãos.</p>
+    <div class="hero-cue" id="heroCue">Role para ver a obra</div>
   </div>
 </section>
 
-<section id="empresa">
-  <div class="wrap about-grid">
-    <div class="about-img reveal">
-      <div class="tag"><b>30+</b>anos de obras</div>
-    </div>
-    <div class="about-text reveal">
-      <div class="eyebrow">A empresa</div>
-      <h2>Experiência de quem constrói em grande escala.</h2>
-      <p>Fundada em 1987, a URB Construtora e Administração tem o maior volume de concreto lançado entre as construtoras de Mato Grosso.</p>
-      <p>Atuamos na construção industrial, comercial e residencial, com departamento próprio para obras comerciais e residenciais. Geramos empregos diretos e indiretos, apoiamos práticas ambientais e financiamos projetos sociais.</p>
-      <div class="areas">
-        <span>Mineração</span><span>Usinas de energia</span><span>Redes de transmissão</span><span>Gasodutos</span><span>Armazenamento de grãos</span><span>Contenção de encostas</span>
-      </div>
-    </div>
+<section class="block split" id="empresa">
+  <h2 class="label">A empresa</h2>
+  <div>
+    <p class="statement">Fundada em 1987, a URB tem o maior volume de concreto lançado entre as construtoras de Mato Grosso.</p>
+    <p class="statement-sub">Executamos obras industriais, comerciais e residenciais, com departamento próprio para as duas últimas. Geramos empregos diretos e indiretos, adotamos práticas ambientais em cada etapa e financiamos projetos sociais nas comunidades onde atuamos.</p>
   </div>
 </section>
 
-<section id="servicos">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><div class="eyebrow">Serviços</div><h2>Da topografia à entrega da obra.</h2></div>
-      <p>Uma equipe completa para tirar o seu projeto do papel, com controle de prazo, custo e qualidade em todas as etapas.</p>
+
+<section class="ba" id="antes-depois" aria-label="Antes e depois de uma obra da URB">
+  <div class="ba-sticky">
+    <img class="ba-img" src="assets/obra-antes.jpg" alt="Vista de drone do terreno no início da obra, com as bases marcadas no chão">
+    <div class="ba-after" id="baAfter"><img class="ba-img" src="assets/obra-depois.jpg" alt="A mesma vista de drone com as bases de concreto concluídas"></div>
+    <canvas id="baSeq" aria-hidden="true"></canvas>
+    <div class="ba-line" id="baLine"></div>
+    <div class="ba-head" id="baHead">
+      <h2>Do gabarito ao concreto</h2>
+      <p>A mesma vista de drone no início e na entrega da obra. Continue rolando para ver o resultado.</p>
     </div>
-    <div class="services reveal">
-      <div class="service"><span class="num">01</span><h3>Obras</h3><p>Execução de obras industriais, comerciais e residenciais de pequeno a grande porte.</p></div>
-      <div class="service"><span class="num">02</span><h3>Projetos</h3><p>Desenvolvimento e compatibilização de projetos alinhados à execução.</p></div>
-      <div class="service"><span class="num">03</span><h3>Engenharia</h3><p>Soluções técnicas para estruturas, fundações e infraestrutura.</p></div>
-      <div class="service"><span class="num">04</span><h3>Topografia</h3><p>Levantamentos e locação de obra com precisão desde o primeiro dia.</p></div>
-      <div class="service"><span class="num">05</span><h3>Gerenciamento</h3><p>Planejamento, controle de custos e acompanhamento de cronograma.</p></div>
-      <div class="service"><span class="num">06</span><h3>Reformas</h3><p>Ampliações e modernizações com mínima interferência na operação.</p></div>
-    </div>
+    <span class="ba-tag ba-tag-l" id="baTagA">Início da obra</span>
+    <span class="ba-tag ba-tag-r" id="baTagB">Obra concluída</span>
+    <p class="ba-end" id="baEnd">Bases de concreto executadas pela URB, prontas para receber os equipamentos.</p>
   </div>
 </section>
 
-<section id="processo">
-  <div class="proc-sticky">
-    <div class="proc-inner">
-      <div class="proc-text">
-        <div class="eyebrow">Como fazemos</div>
-        <h2>Do terreno à entrega.</h2>
-        <ol class="proc-steps" id="proc-steps">
-          <li class="active"><b><span>01</span>Topografia e projeto</b><p>Levantamento do terreno e projeto compatibilizado antes de mover o primeiro metro de terra.</p></li>
-          <li><b><span>02</span>Terraplenagem e fundações</b><p>Equipamento próprio e equipe experiente para preparar o solo com segurança.</p></li>
-          <li><b><span>03</span>Estrutura e execução</b><p>Concreto, estrutura e instalações com controle de prazo, custo e qualidade.</p></li>
-          <li><b><span>04</span>Entrega</b><p>Obra concluída, vistoriada e pronta para operar.</p></li>
-        </ol>
-      </div>
-      <div class="proc-scene">
-        <svg viewBox="0 0 900 520" aria-hidden="true">
-          <!-- prédio -->
-          <g id="ex-building">
-            <g class="floor"><rect x="720" y="380" width="150" height="40" fill="#3a3d40"/><rect class="win" x="734" y="392" width="22" height="16"/><rect class="win" x="764" y="392" width="22" height="16"/><rect class="win" x="804" y="392" width="22" height="16"/><rect class="win" x="834" y="392" width="22" height="16"/></g>
-            <g class="floor"><rect x="720" y="340" width="150" height="40" fill="#45484b"/><rect class="win" x="734" y="352" width="22" height="16"/><rect class="win" x="764" y="352" width="22" height="16"/><rect class="win" x="804" y="352" width="22" height="16"/><rect class="win" x="834" y="352" width="22" height="16"/></g>
-            <g class="floor"><rect x="720" y="300" width="150" height="40" fill="#3a3d40"/><rect class="win" x="734" y="312" width="22" height="16"/><rect class="win" x="764" y="312" width="22" height="16"/><rect class="win" x="804" y="312" width="22" height="16"/><rect class="win" x="834" y="312" width="22" height="16"/></g>
-            <g class="floor"><rect x="720" y="260" width="150" height="40" fill="#45484b"/><rect class="win" x="734" y="272" width="22" height="16"/><rect class="win" x="764" y="272" width="22" height="16"/><rect class="win" x="804" y="272" width="22" height="16"/><rect class="win" x="834" y="272" width="22" height="16"/></g>
-            <g class="floor"><rect x="720" y="220" width="150" height="40" fill="#3a3d40"/><rect class="win" x="734" y="232" width="22" height="16"/><rect class="win" x="764" y="232" width="22" height="16"/><rect class="win" x="804" y="232" width="22" height="16"/><rect class="win" x="834" y="232" width="22" height="16"/></g>
-            <g class="floor"><rect x="712" y="204" width="166" height="16" fill="#f26a1b"/><rect x="740" y="180" width="40" height="24" fill="#2e3134"/></g>
-          </g>
+<section class="block" style="padding-top:0">
+  <div class="areas-head">
+    <h2 class="label">Onde atuamos</h2>
+    <p>Setores em que a URB já entregou obras no estado.</p>
+  </div>
+  <ul class="areas">
+    <li>Mineração</li>
+    <li>Usinas de energia</li>
+    <li>Redes de transmissão</li>
+    <li>Gasodutos</li>
+    <li>Armazenamento de grãos</li>
+    <li>Contenção de encostas</li>
+  </ul>
+</section>
 
-          <!-- escavadeira -->
-          <g id="ex-machine">
-            <!-- esteira -->
-            <rect x="110" y="380" width="262" height="40" rx="20" fill="#1b1c1e" stroke="#2f3133" stroke-width="3"/>
-            <g fill="#3a3c3f"><circle cx="135" cy="400" r="12"/><circle cx="188" cy="400" r="9"/><circle cx="241" cy="400" r="9"/><circle cx="294" cy="400" r="9"/><circle cx="347" cy="400" r="12"/></g>
-            <rect x="205" y="364" width="80" height="18" fill="#26282a"/>
-            <!-- corpo -->
-            <rect x="108" y="308" width="64" height="58" rx="10" fill="#c9540f"/>
-            <path d="M140,292 H352 V366 H140 Z" fill="#f26a1b"/>
-            <rect x="150" y="304" width="90" height="6" fill="#c9540f"/>
-            <rect x="170" y="262" width="9" height="32" fill="#26282a"/>
-            <!-- cabine -->
-            <path d="M246,212 H318 L334,292 H246 Z" fill="#f26a1b"/>
-            <path d="M258,224 H312 L324,282 H258 Z" fill="#8fb3c7" opacity=".55"/>
-            <text x="160" y="345" font-family="Archivo,sans-serif" font-weight="900" font-size="26" fill="#121314">URB</text>
+<section id="obras">
+  <div class="obras-intro"><h2>Obras</h2></div>
+  <article class="scene">
+    <img class="bw" src="https://urbmt.com/site/portfolio/emal/04.jpg" alt="Obra industrial EMAL executada pela URB" loading="lazy">
+    <div class="scene-info"><div><small>Industrial</small><h3>EMAL</h3></div><a href="https://urbmt.com/site/portfolio-emal.php" target="_blank" rel="noopener">Ver a obra</a></div>
+  </article>
+  <article class="scene">
+    <img class="bw" src="https://urbmt.com/site/portfolio/gasocidente/09.jpeg" alt="Obra de gasoduto Gasocidente executada pela URB" loading="lazy">
+    <div class="scene-info"><div><small>Gasodutos</small><h3>Gasocidente</h3></div><a href="https://urbmt.com/site/portfolio-gasocidente.php" target="_blank" rel="noopener">Ver a obra</a></div>
+  </article>
+  <article class="scene">
+    <img class="bw" src="https://urbmt.com/site/portfolio/torkoeste/01.jpg" alt="Obra comercial Torkoeste executada pela URB" loading="lazy">
+    <div class="scene-info"><div><small>Comercial</small><h3>Torkoeste</h3></div><a href="https://urbmt.com/site/portfolio-torkoeste.php" target="_blank" rel="noopener">Ver a obra</a></div>
+  </article>
+  <article class="scene">
+    <img class="bw" src="https://urbmt.com/site/portfolio/residencial/01.jpeg" alt="Obra residencial executada pela URB" loading="lazy">
+    <div class="scene-info"><div><small>Residencial</small><h3>Residencial</h3></div><a href="https://urbmt.com/site/portfolio-residencial.php" target="_blank" rel="noopener">Ver a obra</a></div>
+  </article>
+</section>
 
-            <!-- lança -->
-            <g id="ex-boom">
-              <path d="M320,346 L342,316 Q430,188 528,174 L536,206 Q452,224 350,354 Z" fill="#f26a1b"/>
-              <path d="M362,322 Q432,228 508,198" stroke="#c9540f" stroke-width="7" fill="none" stroke-linecap="round"/>
-              <circle cx="330" cy="330" r="10" fill="#26282a"/>
-              <!-- braço -->
-              <g id="ex-arm">
-                <polygon points="522,160 500,170 575,375 595,366" fill="#e05f14"/>
-                <line x1="512" y1="168" x2="548" y2="270" stroke="#26282a" stroke-width="6" stroke-linecap="round"/>
-                <circle cx="520" cy="190" r="10" fill="#26282a"/>
-                <!-- concha -->
-                <g id="ex-bucket">
-                  <ellipse id="ex-soil" cx="614" cy="380" rx="22" ry="10" fill="#6b4a2f" opacity="0"/>
-                  <path d="M585,370 L630,372 Q642,405 612,425 L572,418 Q562,392 585,370 Z" fill="#2a2c2e" stroke="#3b3e41" stroke-width="2"/>
-                  <path d="M576,419 l6,9 l6,-8 l6,9 l6,-8 l6,9 l6,-6" stroke="#9aa0a5" stroke-width="3" fill="none" stroke-linejoin="round"/>
-                  <circle cx="585" cy="370" r="8" fill="#121314"/>
-                </g>
-              </g>
-            </g>
-          </g>
-
-          <!-- solo (na frente, para a concha "entrar" na terra) -->
-          <rect x="0" y="420" width="900" height="100" fill="#2a2420"/>
-          <rect x="0" y="420" width="900" height="3" fill="#4a3d33"/>
-          <ellipse id="ex-hole" cx="590" cy="423" rx="10" ry="3" fill="#140f0c"/>
-          <g fill="#3a2f27"><circle cx="80" cy="460" r="3"/><circle cx="260" cy="480" r="2"/><circle cx="430" cy="455" r="3"/><circle cx="690" cy="490" r="2"/><circle cx="820" cy="462" r="3"/></g>
-        </svg>
-      </div>
-    </div>
-    <div class="proc-hint" id="proc-hint">Role para ver ↓</div>
-    <div class="proc-bar"><span id="proc-bar"></span></div>
+<section class="block split" id="servicos" style="position:relative;background:var(--black)">
+  <h2 class="label">Serviços</h2>
+  <div class="services">
+    <div class="service"><h3>Obras</h3><p>Execução de obras industriais, comerciais e residenciais, de pequeno a grande porte.</p></div>
+    <div class="service"><h3>Projetos</h3><p>Projetos desenvolvidos e compatibilizados pensando em quem vai executar.</p></div>
+    <div class="service"><h3>Engenharia</h3><p>Soluções técnicas para estruturas, fundações e infraestrutura.</p></div>
+    <div class="service"><h3>Topografia</h3><p>Levantamento e locação de obra com precisão desde o primeiro dia.</p></div>
+    <div class="service"><h3>Gerenciamento</h3><p>Planejamento, controle de custos e acompanhamento de cronograma.</p></div>
+    <div class="service"><h3>Reformas</h3><p>Ampliações e modernizações com o mínimo de interferência na operação.</p></div>
   </div>
 </section>
 
-<section id="portfolio">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><div class="eyebrow">Portfólio</div><h2>Obras que falam por nós.</h2></div>
-      <p>Indústria, energia, gás e habitação: projetos entregues em diferentes setores da economia de Mato Grosso.</p>
-    </div>
-    <div class="portfolio reveal">
-      <a class="project" href="https://urbmt.com/site/portfolio-emal.php" target="_blank"><img src="https://urbmt.com/site/portfolio/emal/04.jpg" alt="Obra industrial EMAL" loading="lazy"><div class="info"><small>Industrial</small><h3>EMAL</h3></div></a>
-      <a class="project" href="https://urbmt.com/site/portfolio-residencial.php" target="_blank"><img src="https://urbmt.com/site/portfolio/residencial/01.jpeg" alt="Obra residencial" loading="lazy"><div class="info"><small>Residencial</small><h3>Residencial</h3></div></a>
-      <a class="project" href="https://urbmt.com/site/portfolio-gasocidente.php" target="_blank"><img src="https://urbmt.com/site/portfolio/gasocidente/09.jpeg" alt="Gasoduto Gasocidente" loading="lazy"><div class="info"><small>Gasodutos</small><h3>Gasocidente</h3></div></a>
-      <a class="project" href="https://urbmt.com/site/portfolio-torkoeste.php" target="_blank"><img src="https://urbmt.com/site/portfolio/torkoeste/01.jpg" alt="Obra comercial Torkoeste" loading="lazy"><div class="info"><small>Comercial</small><h3>Torkoeste</h3></div></a>
-    </div>
+<section class="block split" style="padding-top:0">
+  <h2 class="label">Como trabalhamos</h2>
+  <div class="principles">
+    <div><h3>Segurança</h3><p>Treinamento, inspeções, equipamentos de proteção e procedimentos de emergência em todas as frentes de obra.</p></div>
+    <div><h3>Sustentabilidade</h3><p>Práticas ambientais responsáveis do planejamento à entrega.</p></div>
+    <div><h3>Prazo e custo</h3><p>Recursos otimizados para economizar tempo e dinheiro sem abrir mão da qualidade.</p></div>
   </div>
 </section>
 
-<section id="diferenciais">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><div class="eyebrow">Diferenciais</div><h2>Como trabalhamos.</h2></div>
-      <p>Compromissos que seguimos em todas as obras, da mobilização à entrega.</p>
-    </div>
-    <div class="diffs reveal">
-      <div class="diff">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-        <h3>Segurança do trabalho</h3><p>Treinamentos, inspeções, equipamentos de proteção e procedimentos de emergência em todas as frentes de obra.</p>
-      </div>
-      <div class="diff">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></svg>
-        <h3>Sustentabilidade</h3><p>Práticas ambientais responsáveis em todas as fases do projeto, do planejamento à entrega.</p>
-      </div>
-      <div class="diff">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
-        <h3>Otimização de recursos</h3><p>Planejamento focado em economia de tempo e custos, sem abrir mão da qualidade.</p>
-      </div>
-    </div>
+<section class="block clients-sec">
+  <h2 class="label">Clientes e parceiros</h2>
+  <div class="clients">
+    <img src="https://urbmt.com/site/images/image1.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image2.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image3.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image4.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image5.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image6.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image7.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image8.jpg" alt="Cliente da URB" loading="lazy">
+    <img src="https://urbmt.com/site/images/image9.jpg" alt="Cliente da URB" loading="lazy">
   </div>
 </section>
 
-<section id="clientes">
-  <div class="wrap">
-    <div class="sec-head reveal" style="margin-bottom:40px">
-      <div><div class="eyebrow">Clientes e parceiros</div><h2>Quem confia na URB.</h2></div>
-    </div>
-    <div class="clients reveal">
-      <img src="https://urbmt.com/site/images/image1.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image2.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image3.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image4.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image5.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image6.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image7.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image8.jpg" alt="Cliente" loading="lazy">
-      <img src="https://urbmt.com/site/images/image9.jpg" alt="Cliente" loading="lazy">
-    </div>
+<section class="block contact" id="contato">
+  <h2>Qual é a sua próxima obra?</h2>
+  <div class="contact-row">
+    <a class="btn" href="https://wa.me/556599813519" target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a>
+    <div><small>Telefone</small><a href="tel:+556533652954">(65) 3365-2954</a></div>
+    <div><small>Escritório</small><a href="https://www.google.com/maps/search/?api=1&query=Av.+Isaac+P%C3%B3voas,+1331,+Cuiab%C3%A1+MT" target="_blank" rel="noopener">Av. Isaac Póvoas, 1331, sala 51<br>Centro Norte, Cuiabá, MT</a></div>
+    <div><small>Instagram</small><a href="https://www.instagram.com/urbmtconstrutora/" target="_blank" rel="noopener">@urbmtconstrutora</a></div>
   </div>
 </section>
 
-<section id="contato">
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <div class="eyebrow">Contato</div>
-      <h2>Vamos tirar sua obra do papel?</h2>
-      <ul class="contact-list">
-        <li><div><small>Endereço</small>Av. Isaac Póvoas, 1331, Sala 51<br>Centro Norte, Cuiabá – MT, 78045-900</div></li>
-        <li><div><small>Telefone</small><a href="tel:+556533652954">(65) 3365-2954</a></div></li>
-        <li><div><small>WhatsApp</small><a href="https://wa.me/556599813519" target="_blank">(65) 9981-3519</a></div></li>
-        <li><div><small>Instagram</small><a href="https://www.instagram.com/urbmtconstrutora/" target="_blank">@urbmtconstrutora</a></div></li>
-      </ul>
-      <a href="https://wa.me/556599813519" target="_blank" class="btn btn-accent">Falar no WhatsApp →</a>
-    </div>
-    <div class="map reveal">
-      <iframe src="https://www.google.com/maps?q=Av.+Isaac+P%C3%B3voas,+1331,+Cuiab%C3%A1+-+MT&output=embed" loading="lazy" title="Mapa URB Construtora"></iframe>
-    </div>
-  </div>
-  <footer>
-    <div class="wrap">
-      <span>© <span id="ano"></span> URB Construtora e Administração. Todos os direitos reservados.</span>
-      <a href="#top">Voltar ao topo ↑</a>
-    </div>
-  </footer>
-</section>
+</main>
 
-<a class="wa-float" href="https://wa.me/556599813519" target="_blank" aria-label="WhatsApp">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+<footer>
+  <span>© <span id="ano"></span> URB Construtora e Administração</span>
+  <span>Cuiabá, Mato Grosso</span>
+</footer>
+
+<a class="wa" href="https://wa.me/556599813519" target="_blank" rel="noopener" aria-label="Falar com a URB pelo WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#000"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
 </a>
 
 <script>
   document.getElementById('ano').textContent = new Date().getFullYear();
-  const header = document.querySelector('header');
-  const onScroll = () => header.classList.toggle('solid', window.scrollY > 40);
-  window.addEventListener('scroll', onScroll); onScroll();
-  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  /* ===== Escavadeira animada no scroll ===== */
+  /* O quadro de cinema que abre conforme o scroll */
   (function(){
-    const sec = document.getElementById('processo');
-    if (!sec) return;
-    const $ = id => document.getElementById(id);
-    const machine = $('ex-machine'), boom = $('ex-boom'), arm = $('ex-arm'), bucket = $('ex-bucket');
-    const soil = $('ex-soil'), hole = $('ex-hole'), building = $('ex-building');
-    const floors = building.querySelectorAll('.floor');
-    const steps = $('proc-steps').children, bar = $('proc-bar'), hint = $('proc-hint');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const hero = document.getElementById('hero');
+    const media = document.getElementById('heroMedia');
+    const title = document.getElementById('heroTitle');
+    const caption = document.getElementById('heroCaption');
+    const cue = document.getElementById('heroCue');
     const clamp = v => Math.min(1, Math.max(0, v));
-    const ease = t => t * t * (3 - 2 * t);
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    const lerp = (a, b, t) => a + (b - a) * t;
+    let target = 0, cur = 0, start;
 
-    // Poses de um ciclo de escavação: [momento, lança, braço, concha] (graus)
-    const K = [
-      [0.00, -22, -30, -35],  // erguida, pronta
-      [0.30,  10, -10, -12],  // crava no solo
-      [0.50,   9,  10,  30],  // puxa e fecha a concha
-      [0.70, -28,   8,  40],  // levanta com terra
-      [0.85, -24, -22, -70],  // despeja
-      [1.00, -22, -30, -35]
-    ];
-    function pose(t){
-      for (let i = 0; i < K.length - 1; i++){
-        if (t <= K[i+1][0]){
-          const s = ease((t - K[i][0]) / (K[i+1][0] - K[i][0]));
-          return [1,2,3].map(j => K[i][j] + (K[i+1][j] - K[i][j]) * s);
-        }
-      }
-      return K[0].slice(1);
+    function setStart(){
+      start = innerWidth <= 900 ? [56, 5, 12, 22] : [52, 4, 9, 46];
     }
+    setStart(); addEventListener('resize', setStart);
 
     function render(p){
-      const drive = ease(clamp(p / 0.1));
-      machine.setAttribute('transform', `translate(${(1 - drive) * -460} 0)`);
-
-      const dig = clamp((p - 0.1) / 0.8) * 3;      // 3 ciclos de escavação
-      const t = dig >= 3 ? 0 : dig % 1;
-      const [b, a, k] = pose(t);
-      boom.setAttribute('transform', `rotate(${b} 330 330)`);
-      arm.setAttribute('transform', `rotate(${a} 520 190)`);
-      bucket.setAttribute('transform', `rotate(${k} 585 370)`);
-
-      // terra na concha: aparece ao fechar, some ao despejar
-      const soilOp = t > 0.45 && t < 0.82 ? 1 : (t >= 0.82 && t < 0.9 ? 1 - (t - 0.82) / 0.08 : 0);
-      soil.setAttribute('opacity', p > 0.1 ? soilOp : 0);
-
-      const h = clamp((p - 0.1) / 0.8);
-      hole.setAttribute('rx', 10 + 70 * h);
-      hole.setAttribute('ry', 3 + 9 * h);
-
-      // prédio sobe andar por andar
-      const built = clamp((p - 0.3) / 0.6) * floors.length;
-      floors.forEach((f, i) => {
-        const o = clamp(built - i);
-        f.setAttribute('opacity', o);
-        f.setAttribute('transform', `translate(0 ${(1 - o) * 14})`);
-      });
-      building.classList.toggle('lit', p > 0.92);
-
-      const idx = Math.min(3, Math.floor(p * 4));
-      for (let i = 0; i < steps.length; i++) steps[i].classList.toggle('active', i === idx);
-      bar.style.width = (p * 100) + '%';
-      hint.style.opacity = p > 0.03 ? 0 : 1;
+      const e = ease(clamp(p / 0.75));
+      const [t, r, b, l] = start.map(v => lerp(v, 0, e));
+      media.style.clipPath = `inset(${t}% ${r}% ${b}% ${l}%)`;
+      title.style.transform = `translateY(${-e * 9}vh)`;
+      title.style.opacity = 1 - clamp((p - 0.22) / 0.33);
+      caption.style.opacity = clamp((p - 0.7) / 0.25);
+      caption.style.transform = `translateY(${(1 - clamp((p - 0.7) / 0.25)) * 20}px)`;
+      cue.style.opacity = 1 - clamp(p / 0.08);
     }
 
-    let target = 0, cur = 0;
-    function frame(){
-      const r = sec.getBoundingClientRect();
-      const total = sec.offsetHeight - window.innerHeight;
-      target = clamp(-r.top / total);
-      cur += (target - cur) * 0.12;
+    (function frame(){
+      const total = hero.offsetHeight - innerHeight;
+      target = clamp(-hero.getBoundingClientRect().top / total);
+      cur += (target - cur) * 0.1;
       if (Math.abs(target - cur) < 0.0005) cur = target;
       render(cur);
       requestAnimationFrame(frame);
+    })();
+  })();
+  /* Antes e depois: cortina + sobrevoo controlados pelo scroll */
+  (function(){
+    const sec = document.getElementById('antes-depois');
+    if (!sec) return;
+    const $ = id => document.getElementById(id);
+    const after = $('baAfter'), line = $('baLine'), head = $('baHead');
+    const tagA = $('baTagA'), tagB = $('baTagB'), end = $('baEnd'), cv = $('baSeq'), ctx = cv.getContext('2d');
+    const clamp = v => Math.min(1, Math.max(0, v));
+    const ease = t => t < .5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2;
+    const N = 88, frames = new Array(N);
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function size(){
+      const d = Math.min(devicePixelRatio || 1, 1.5);
+      cv.width = Math.round(innerWidth * d); cv.height = Math.round(innerHeight * d);
+      last = -1;
     }
-    render(0);
-    requestAnimationFrame(frame);
+    let last = -1;
+    function draw(i){
+      let j = i; while (j >= 0 && !(frames[j] && frames[j].complete && frames[j].naturalWidth)) j--;
+      if (j < 0 || j === last) return;
+      last = j;
+      const im = frames[j], s = Math.max(cv.width / im.naturalWidth, cv.height / im.naturalHeight);
+      const w = im.naturalWidth * s, h = im.naturalHeight * s;
+      const fx = cv.width < cv.height ? 0.3 : 0.5;
+      ctx.drawImage(im, (cv.width - w) * fx, (cv.height - h) / 2, w, h);
+    }
+    let loading = false;
+    function load(){
+      if (loading || reduce) return; loading = true;
+      for (let i = 0; i < N; i++){ const im = new Image(); im.decoding = 'async'; im.src = `assets/seq/${String(i).padStart(3,'0')}.jpg`; frames[i] = im; }
+    }
+    new IntersectionObserver(es => { if (es[0].isIntersecting) load(); }, { rootMargin: '200% 0px' }).observe(sec);
+
+    function render(p){
+      const w = ease(clamp((p - 0.06) / 0.4));
+      after.style.clipPath = `inset(0 ${(1 - w) * 100}% 0 0)`;
+      line.style.left = (w * 100) + '%';
+      line.style.opacity = w > 0.002 && w < 0.998 ? 1 : 0;
+      head.style.opacity = 1 - clamp((p - 0.28) / 0.14);
+      tagA.style.opacity = 1 - clamp((w - 0.8) / 0.2);
+      const sq = clamp((p - 0.56) / 0.4);
+      tagB.style.opacity = clamp((w - 0.2) / 0.25) * (1 - clamp(sq / 0.06));
+      cv.style.opacity = clamp((p - 0.53) / 0.03);
+      if (p > 0.52) draw(Math.round(sq * (N - 1)));
+      end.style.opacity = clamp((p - 0.9) / 0.07);
+    }
+
+    if (reduce){ render(0.27); return; }
+    size(); addEventListener('resize', size);
+    let target = 0, cur = 0;
+    (function frame(){
+      const total = sec.offsetHeight - innerHeight;
+      target = clamp(-sec.getBoundingClientRect().top / total);
+      cur += (target - cur) * 0.12;
+      if (Math.abs(target - cur) < 0.0004) cur = target;
+      render(cur);
+      requestAnimationFrame(frame);
+    })();
   })();
 </script>
 </body>
